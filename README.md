@@ -1,5 +1,5 @@
 # EX No.3.2. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
+## DATE:06.12.2026
 ## AIM:
 To create a 3D model from given orthographic projection.
 
@@ -10,38 +10,21 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198823371-bacc7928-28aa-45dd-a652-8833f95e3ea9.png)
+1. Open a new file, select the Sketch option, and choose the required sketching plane.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+2. Draw the given sketch using sketching tools such as Line, Circle, Rectangle, and Arc. Modify the sketch using Trim, Mirror, and Move tools.
 
-![image](https://user-images.githubusercontent.com/113594316/198823384-c72c4c0f-9650-48db-b7da-697a0f22886b.png)
+3. Check the sketch dimensions using the Inspect tool and click Finish Sketch. Then use the Extrude option to create a 3D model.
 
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823390-0832a221-257e-439f-99b4-1a8beca74b56.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823401-1b79c82e-7665-4874-8135-52cbce3bb50d.png)
-
-7.	Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198823408-d3d678f1-2247-41a2-abdd-b9a8918daef8.png)
-
-
-8.	After finishing the model convert to drawing sheet per  ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198823415-9d0a9454-b197-44bf-b90f-179c75602500.png)
+4. After completing the 3D model, convert it into a Drawing Sheet according to ISO standards.
+<img width="1582" height="825" alt="Screenshot 2026-12-06 170435" src="https://github.com/user-attachments/assets/15185f7f-16cb-4141-9311-5827b1d5e0cf" />
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
 
 ## OUTPUT:
+<img width="1012" height="710" alt="Screenshot 2026-12-06 170644" src="https://github.com/user-attachments/assets/531c5db4-09a3-4570-b970-0f5014ba8760" />
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
